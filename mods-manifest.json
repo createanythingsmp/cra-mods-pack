@@ -1,6 +1,6 @@
 {
   "pack": "CrA-mods",
-  "updated": "2026-12-16T18:54:17Z",
+  "updated": "2026-12-16T19:16:29Z",
   "mcVersion": "1.21.1",
   "loaderKind": "neoforge",
   "loaderVersion": "21.1.265",
@@ -1140,9 +1140,9 @@
       "url": "https://raw.githubusercontent.com/createanythingsmp/cra-mods-pack/main/jars/txnilib-neoforge-1.0.24-1.21.1.jar"
     },
     {
-      "name": "veil-neoforge-1.21.1-4.5.3.jar",
-      "sha1": "257644ac18891a4e36892f82159198de8d8401f6",
-      "size": 3403591,
+      "name": "veil-neoforge-1.21.1-4.5.2.jar",
+      "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f",
+      "size": 3402614,
       "src": "modrinth"
     },
     {
