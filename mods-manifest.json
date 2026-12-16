@@ -1,6 +1,6 @@
 {
   "pack": "CrA-mods",
-  "updated": "2026-12-11T15:35:14Z",
+  "updated": "2026-12-16T11:05:38Z",
   "mcVersion": "1.21.1",
   "loaderKind": "neoforge",
   "loaderVersion": "21.1.265",
@@ -444,21 +444,9 @@
       "src": "modrinth"
     },
     {
-      "name": "create-stuff-additions1.21.1_v2.1.4b.jar",
-      "sha1": "246915560f74b92e0186c22da26be8995380c443",
-      "size": 1347181,
-      "src": "modrinth"
-    },
-    {
       "name": "createaddition-1.7.2.jar",
       "sha1": "8e7158d3144b1ee97e58092fe006675b0e09f6d8",
       "size": 1772844,
-      "src": "modrinth"
-    },
-    {
-      "name": "createadvancedoptimization-1.6.jar",
-      "sha1": "6183d8b11d8f08ebc63eb18aa22203bfe7b3330d",
-      "size": 821029,
       "src": "modrinth"
     },
     {
@@ -498,9 +486,9 @@
       "src": "modrinth"
     },
     {
-      "name": "createfood-neoforge-1.21.1-3.1.0.jar",
-      "sha1": "a5e91927804a373c6680f03e250586bd5b2a6135",
-      "size": 12362963,
+      "name": "createfood-neoforge-1.21.1-3.2.0.jar",
+      "sha1": "ccf03590bd01405b30a5098f5b84e4f480f6f6c3",
+      "size": 12645700,
       "src": "modrinth"
     },
     {
@@ -520,12 +508,6 @@
       "sha1": "f964c0739ea8baebd70b0e34e890e9e43b311c52",
       "size": 8356590,
       "url": "https://raw.githubusercontent.com/createanythingsmp/cra-mods-pack/main/jars/createnuclear-2.0.1-neoforge.jar"
-    },
-    {
-      "name": "createpropulsion-2.0.jar",
-      "sha1": "7cabfb5e2b335db662e609eff2a37ae9d1a96d18",
-      "size": 2184006,
-      "src": "modrinth"
     },
     {
       "name": "createpropulsion-2.1.jar",
@@ -591,12 +573,6 @@
       "name": "DnDesires-1.21.1-2.3a-BETA.jar",
       "sha1": "72635119b4bcc49b050c50d6cbb1abb02bb3982a",
       "size": 1249099,
-      "src": "modrinth"
-    },
-    {
-      "name": "does_it_tick-2.0.0+1.21.1-neoforge.jar",
-      "sha1": "2b75da72c8c665e13c73ac56307a05b36f504144",
-      "size": 79364,
       "src": "modrinth"
     },
     {
@@ -858,12 +834,6 @@
       "src": "modrinth"
     },
     {
-      "name": "ldlib2-neoforge-1.21.1-2.2.48-all.jar",
-      "sha1": "1996ca1f77bd9cf379972316e421067217c6ffa4",
-      "size": 8186676,
-      "src": "modrinth"
-    },
-    {
       "name": "ldlib2-neoforge-1.21.1-2.2.49-all.jar",
       "sha1": "2bdaef6b9bf3d48fa1af0b36c57ef18144611f3f",
       "size": 8241668,
@@ -895,7 +865,7 @@
     },
     {
       "name": "mezzconfig.jar",
-      "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
+      "sha1": "9ccf250d2fa167a4b12634a0b273510b26e4f2de",
       "size": 347845,
       "src": "modrinth"
     },
@@ -1080,21 +1050,9 @@
       "src": "modrinth"
     },
     {
-      "name": "sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
-      "sha1": "63a84fe0e3bb78fdaa55a0b2e6d97b00c3765d79",
-      "size": 1272052,
-      "src": "modrinth"
-    },
-    {
-      "name": "sophisticatedbackpacks-1.21.1-3.26.26.2281.jar",
-      "sha1": "77118f816312dd679a80d70059120a4cfadf3fe9",
-      "size": 1377934,
-      "src": "modrinth"
-    },
-    {
-      "name": "sophisticatedcore-1.21.1-1.5.44.2506.jar",
-      "sha1": "b5a2a4dfa3f95502b1f83b627820b14e7a9a2108",
-      "size": 1857409,
+      "name": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+      "sha1": "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb",
+      "size": 1377347,
       "src": "modrinth"
     },
     {
@@ -1128,21 +1086,15 @@
       "src": "modrinth"
     },
     {
-      "name": "supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
-      "sha1": "ae2644cd4836e17b5ce8270d111b69e3c30c6035",
-      "size": 593501,
+      "name": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+      "sha1": "4fac9472cbc61d8999591198030b747127934ef5",
+      "size": 593897,
       "src": "modrinth"
     },
     {
       "name": "supplementaries-1.21.1-4.1.4-neoforge.jar",
       "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
       "size": 13944698,
-      "src": "modrinth"
-    },
-    {
-      "name": "supplementaries-1.21.1-4.1.6-neoforge.jar",
-      "sha1": "be89c538c4509a03ec82989119dd0109094a0f04",
-      "size": 13947761,
       "src": "modrinth"
     },
     {
@@ -1194,9 +1146,9 @@
       "src": "modrinth"
     },
     {
-      "name": "vestalihy-2.6.0-all.jar",
-      "sha1": "3c7e2622234396f70dbeb929adad1312b9ef25a6",
-      "size": 14404787,
+      "name": "vestalihy-2.6.1-all.jar",
+      "sha1": "47cdc4c31ecd1909d552cb296b483ff328f0dfa5",
+      "size": 14404562,
       "src": "modrinth"
     },
     {
