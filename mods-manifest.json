@@ -1,6 +1,6 @@
 {
   "pack": "CrA-mods",
-  "updated": "2026-12-16T11:05:38Z",
+  "updated": "2026-12-16T18:54:17Z",
   "mcVersion": "1.21.1",
   "loaderKind": "neoforge",
   "loaderVersion": "21.1.265",
@@ -150,9 +150,9 @@
       "src": "modrinth"
     },
     {
-      "name": "cbc_going_ballistic-0.3.3.jar",
-      "sha1": "e111a251788801bccb84013c658a2205e958a49e",
-      "size": 214838,
+      "name": "cbc_going_ballistic-0.3.4.jar",
+      "sha1": "a7cd753d831a5a57b7c82141bb13dca2ea7b3d88",
+      "size": 215248,
       "src": "modrinth"
     },
     {
@@ -216,9 +216,9 @@
       "src": "modrinth"
     },
     {
-      "name": "cloth-config-15.0.140-neoforge.jar",
-      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
-      "size": 1163890,
+      "name": "cloth-config-15.0.166-neoforge.jar",
+      "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+      "size": 1164704,
       "src": "modrinth"
     },
     {
@@ -384,9 +384,9 @@
       "src": "modrinth"
     },
     {
-      "name": "create_train_parts-0.6.1-1.21.1-6.0.10-281.jar",
-      "sha1": "dcda1ecbe4b0dd59bd5b6df152a65b537bc61f4d",
-      "size": 1301674,
+      "name": "create_train_parts-0.7.0-1.21.1-6.0.10-281.jar",
+      "sha1": "369292fd77f4078ebc15c0a8f1d2e4a5eac9326b",
+      "size": 1630977,
       "src": "modrinth"
     },
     {
@@ -834,9 +834,9 @@
       "src": "modrinth"
     },
     {
-      "name": "ldlib2-neoforge-1.21.1-2.2.49-all.jar",
-      "sha1": "2bdaef6b9bf3d48fa1af0b36c57ef18144611f3f",
-      "size": 8241668,
+      "name": "ldlib2-neoforge-1.21.1-2.2.47-all.jar",
+      "sha1": "7f5ce8dcf8a6ee9aaf84db2205b8afbaa3bf5d42",
+      "size": 8150838,
       "src": "modrinth"
     },
     {
@@ -1086,9 +1086,9 @@
       "src": "modrinth"
     },
     {
-      "name": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
-      "sha1": "4fac9472cbc61d8999591198030b747127934ef5",
-      "size": 593897,
+      "name": "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+      "sha1": "292529a45b87eb3191196752cb1b9694b634ab57",
+      "size": 594133,
       "src": "modrinth"
     },
     {
@@ -1140,9 +1140,9 @@
       "url": "https://raw.githubusercontent.com/createanythingsmp/cra-mods-pack/main/jars/txnilib-neoforge-1.0.24-1.21.1.jar"
     },
     {
-      "name": "veil-neoforge-1.21.1-4.5.2.jar",
-      "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f",
-      "size": 3402614,
+      "name": "veil-neoforge-1.21.1-4.5.3.jar",
+      "sha1": "257644ac18891a4e36892f82159198de8d8401f6",
+      "size": 3403591,
       "src": "modrinth"
     },
     {
@@ -1158,9 +1158,9 @@
       "src": "modrinth"
     },
     {
-      "name": "VS-Sable-HoseConnectors-0.2.2-1.21.1.jar",
-      "sha1": "c7bcae645d9c505b2bb68c97648008c65cd69621",
-      "size": 2088408,
+      "name": "VS-Sable-HoseConnectors-0.2.3-1.21.1.jar",
+      "sha1": "a3956526c73e8dfb18319ea6fb4657fdff249cd2",
+      "size": 2087630,
       "src": "modrinth"
     },
     {
