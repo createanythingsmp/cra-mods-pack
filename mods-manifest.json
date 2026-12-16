@@ -1,6 +1,6 @@
 {
   "pack": "CrA-mods",
-  "updated": "2026-12-16T19:16:29Z",
+  "updated": "2026-12-16T22:13:48Z",
   "mcVersion": "1.21.1",
   "loaderKind": "neoforge",
   "loaderVersion": "21.1.265",
@@ -438,9 +438,9 @@
       "src": "modrinth"
     },
     {
-      "name": "create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar",
-      "sha1": "20b78216fcc33c0b3e7fc4b572c7d3c0cb07a26c",
-      "size": 1075620,
+      "name": "create-stuff-additions1.21.1_v2.1.4b.jar",
+      "sha1": "246915560f74b92e0186c22da26be8995380c443",
+      "size": 1347181,
       "src": "modrinth"
     },
     {
